@@ -17,8 +17,8 @@
 # zip is what makes this work — an unsigned one would install and then refuse
 # to open, which is worse than not offering it.
 cask "patina" do
-  version "0.1.0"
-  sha256 "7aa9b8803d21e1672c5a3ec5b5449a5849ea9dc4423e746edb6693bb4bcb2eac"
+  version "0.2.0"
+  sha256 "8e5f2896fd5210874b1cc53d226b49292b7a84a1df14cb0e361cadfb145c5a1b"
 
   url "https://github.com/jzbz/patina/releases/download/v#{version}/patina-v#{version}-macos-universal.zip",
       verified: "github.com/jzbz/patina/"
