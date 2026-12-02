@@ -17,8 +17,8 @@
 # zip is what makes this work — an unsigned one would install and then refuse
 # to open, which is worse than not offering it.
 cask "rpgp" do
-  version "0.1.5"
-  sha256 "ead1cc1ce2115e2d2033d5aaf2bedccd18e9d3d675aa85a221e9a333f7a9e91c"
+  version "0.1.6"
+  sha256 "e05ef04f7ebe503a5f327831130a4a066392bd06bbe28305e31f2747d2b60339"
 
   url "https://github.com/jzbz/rpgp/releases/download/v#{version}/rpgp-v#{version}-macos-universal.zip",
       verified: "github.com/jzbz/rpgp/"
