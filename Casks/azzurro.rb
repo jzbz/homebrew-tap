@@ -17,8 +17,8 @@
 # zip is what makes this work — an unsigned one would install and then refuse
 # to open, which is worse than not offering it.
 cask "azzurro" do
-  version "0.3.0"
-  sha256 "94484c11b4563d740a68490aa37b49cc344221569e4896005acb6cdb7622a67a"
+  version "0.4.0"
+  sha256 "cccb81c11af1f9ec45e2384cf63d57875cbcbea43aef113be40e4986e7fc5463"
 
   url "https://github.com/jzbz/azzurro/releases/download/v#{version}/azzurro-v#{version}-macos-universal.zip",
       verified: "github.com/jzbz/azzurro/"
