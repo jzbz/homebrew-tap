@@ -20,8 +20,7 @@ cask "azzurro" do
   version "0.4.0"
   sha256 "cccb81c11af1f9ec45e2384cf63d57875cbcbea43aef113be40e4986e7fc5463"
 
-  url "https://github.com/jzbz/azzurro/releases/download/v#{version}/azzurro-v#{version}-macos-universal.zip",
-      verified: "github.com/jzbz/azzurro/"
+  url "https://github.com/jzbz/azzurro/releases/download/v#{version}/azzurro-v#{version}-macos-universal.zip"
   name "Azzurro"
   desc "Control BluOS players"
   homepage "https://azzurro.blue/"
@@ -31,9 +30,10 @@ cask "azzurro" do
     strategy :github_latest
   end
 
-  # Matches LSMinimumSystemVersion in the bundle's Info.plist. Both slices of
-  # the universal binary are built against 11.0.
-  depends_on macos: :big_sur
+  # Both slices of the universal binary are built against macOS 11.0
+  # (LSMinimumSystemVersion in Info.plist), which is older than Homebrew's
+  # minimum supported macOS; Homebrew/OSDependsOn requires bare :macos.
+  depends_on :macos
 
   app "Azzurro.app"
 
