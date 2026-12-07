@@ -1,6 +1,6 @@
 cask "azzurro" do
-  version "0.4.0"
-  sha256 "cccb81c11af1f9ec45e2384cf63d57875cbcbea43aef113be40e4986e7fc5463"
+  version "0.4.1"
+  sha256 "09efe9e7400811f61ce5a86fde270c53ae229b6348f808aba513effdb42cc5fd"
 
   url "https://github.com/jzbz/azzurro/releases/download/v#{version}/azzurro-v#{version}-macos-universal.zip"
   name "Azzurro"

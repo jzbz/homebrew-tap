@@ -1,6 +1,6 @@
 cask "rpgp" do
-  version "0.1.6"
-  sha256 "e05ef04f7ebe503a5f327831130a4a066392bd06bbe28305e31f2747d2b60339"
+  version "0.1.7"
+  sha256 "bb6720138131817e35fa65f57e74b433d04936f54583a4cfc73e6fd29f16d0c6"
 
   url "https://github.com/jzbz/rpgp/releases/download/v#{version}/rpgp-v#{version}-macos-universal.zip"
   name "rPGP"
